@@ -14,3 +14,6 @@ dependencyResolutionManagement {
 # build.gradle# 
 implementation 'com.ebanx:swipe-button:0.4.0'
 
+
+# src # 
+https://www.youtube.com/watch?v=EaoUvLJczEg
