@@ -10,3 +10,7 @@ dependencyResolutionManagement {
 
     }
 
+
+# build.gradle# 
+implementation 'com.ebanx:swipe-button:0.4.0'
+
